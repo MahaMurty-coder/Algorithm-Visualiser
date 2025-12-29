@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* 🌈 Gradient Background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #8B5CF6, #EC4899);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.8s ease-in;
+}
+
+/* Main container */
+.main-wrapper {
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.95),
+        rgba(255, 255, 255, 0.85)
+    );
+    border-radius: 20px;
+    padding: 50px 40px;
+    max-width: 1200px;
+    width: 95%;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+.visualizer {
+    margin-top: 20px;
+}
+
+#stack-visual {
+    display: flex;
+    gap: 10px;
+    min-height: 60px;
+    align-items: flex-end;
+}
+
+.stack-item {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #8B5CF6, #EC4899);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-weight: bold;
+    animation: popIn 0.3s ease;
+}
+
+@keyframes popIn {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Main heading */
+.main-title {
+    text-align: center;
+    color: #8B5CF6; /* Violet */
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* Subheading */
+.main-subtitle {
+    text-align: center;
+    color: #6B7280;
+    font-size: 18px;
+    margin-bottom: 50px;
+}
+
+/* Cards layout */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* Algorithm cards */
+.algo-card {
+    background-color: #FFFFFF;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 12px 30px rgba(139, 92, 246, 0.25);
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Gradient strip on top of card */
+.algo-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 100%;
+    background: linear-gradient(90deg, #8B5CF6, #EC4899);
+}
+
+/* Card heading */
+.algo-card h2 {
+    color: #8B5CF6;
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+/* Bullet points */
+.algo-card ul {
+    padding-left: 18px;
+}
+
+.algo-card li {
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+/* Hover animation */
+.algo-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px rgba(236, 72, 153, 0.35);
+    cursor: pointer;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 900px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .main-title {
+        font-size: 36px;
+    }
+
+    .main-subtitle {
+        font-size: 15px;
+    }
+}

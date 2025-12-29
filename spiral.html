@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spiral Matrix Algorithm</title>
+    <link rel="stylesheet" href="spiral.css">
+</head>
+<body>
+<a href="index.html" class="back-btn">← Back to Home</a>
+<div class="page-wrapper">
+
+    <!-- SECTION 1: TITLE -->
+    <section class="section">
+        <h1 class="page-title">Spiral Matrix</h1>
+        <p class="page-subtitle">
+            Learn how a matrix is traversed in spiral order using visualization
+        </p>
+    </section>
+
+    <!-- SECTION 2: INPUT -->
+    <section class="section">
+        <h2>Try It Yourself</h2>
+        <p>Enter matrix size and see how the matrix is printed.</p>
+
+        <!-- JS FROM TEAMMATE WILL USE THIS -->
+        <div class="input-area">
+            <input type="number" placeholder="Rows" id="rows">
+            <input type="number" placeholder="Columns" id="cols">
+            <button onclick="generateMatrix()">Generate Matrix</button>
+        </div>
+
+        <div id="matrix-output"></div>
+    </section>
+
+    <!-- SECTION 3: ALGORITHM EXPLANATION -->
+    <section class="section">
+        <h2>Step-by-Step Algorithm Explanation</h2>
+
+        <ol class="steps">
+            <li>Initialize four boundaries: top, bottom, left, right.</li>
+            <li>Traverse from left to right across the top row.</li>
+            <li>Traverse from top to bottom along the right column.</li>
+            <li>Traverse from right to left across the bottom row.</li>
+            <li>Traverse from bottom to top along the left column.</li>
+            <li>Repeat until all elements are visited.</li>
+        </ol>
+    </section>
+    <!-- SECTION: STEP-BY-STEP VISUALIZATION -->
+    <section class="section">
+    <h2>Spiral Traversal – Step Visualization</h2>
+
+    <div class="step-controls" id="step-controls">
+        <button id="start-btn" onclick="startLearning()">Start Learning Step-by-Step</button>
+        <button id="next-btn" onclick="nextStep()" style="display:none;">Next</button>
+    </div>
+
+    <div id="algorithm-steps"></div>
+</section>
+
+<!-- CODE IMPLEMENTATION -->
+<section class="section">
+    <h2>Code Implementation</h2>
+
+    <div class="code-tabs">
+        <button class="spiral-tab active"
+                onclick="switchSpiralCode('c', this)">C</button>
+        <button class="spiral-tab"
+                onclick="switchSpiralCode('java', this)">Java</button>
+        <button class="spiral-tab"
+                onclick="switchSpiralCode('python', this)">Python</button>
+    </div>
+
+    <pre class="code-box" id="spiral-code-display"></pre>
+</section>
+
+
+    <!-- SECTION 4: VIDEO -->
+    <section class="section">
+    <h2>Video Explanation</h2>
+    <iframe
+        src="https://www.youtube-nocookie.com/embed/3Zv-s9UUrFM"
+        title="Spiral Matrix Explanation"
+        allowfullscreen>
+    </iframe>
+</section>
+
+    <!-- SECTION 5: PRACTICE -->
+    <section class="section">
+        <h2>Practice Problems</h2>
+        <ul class="practice">
+            <li>Print a 3×3 matrix in spiral order.</li>
+            <li>Print a rectangular matrix in spiral order.</li>
+            <li>Modify the algorithm to print anti-spiral order.</li>
+        </ul>
+    </section>
+
+</div>
+
+<!-- TEAMMATE JS CONNECTS HERE -->
+<script src="spiral.js"></script>
+    <script>
+        const sections = document.querySelectorAll('.section');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.2 });
+
+        sections.forEach(section => observer.observe(section));
+    </script>
+
+</body>
+</html>

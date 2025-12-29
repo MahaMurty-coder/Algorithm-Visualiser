@@ -1,0 +1,210 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: #ffffff;
+    color: #8B5CF6;
+    padding: 10px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.back-btn:hover {
+    background: linear-gradient(90deg, #8B5CF6, #EC4899);
+    color: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #8B5CF6, #EC4899);
+    padding: 30px 15px;
+}
+
+.page-wrapper {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+/* Sections */
+.section {
+    margin-bottom: 60px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.page-title {
+    text-align: center;
+    color: #6F86A3;
+    font-size: 42px;
+}
+
+.page-subtitle {
+    text-align: center;
+    margin-top: 10px;
+    color: #6F86A3;
+}
+
+/* Headings */
+.section h2 {
+    color: #6F86A3;
+    margin-bottom: 15px;
+}
+
+/* Input */
+.input-area {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.input-area input {
+    padding: 8px;
+    width: 120px;
+}
+
+.input-area button {
+    padding: 8px 16px;
+    background: linear-gradient(90deg, #8B5CF6, #EC4899);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.matrix-grid,
+.algorithm-grid {
+    display: grid;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.cell,
+.algorithm-cell {
+    width: 45px;
+    height: 45px;
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.cell.active,
+.algorithm-cell.active {
+    background: linear-gradient(135deg, #8B5CF6, #EC4899);
+    color: white;
+}
+
+.step-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.step-controls button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #8B5CF6;
+    color: white;
+    cursor: pointer;
+}
+
+.step-container {
+    margin-bottom: 25px;
+}
+
+/* Steps */
+.steps {
+    padding-left: 20px;
+}
+
+.steps li {
+    margin-bottom: 10px;
+}
+
+/* Video */
+iframe {
+    width: 100%;
+    height: 300px;
+    border-radius: 12px;
+    border: none;
+    margin-top: 15px;
+}
+
+/* ===============================
+   CODE SNIPPETS (SPIRAL MATRIX)
+================================ */
+
+/* Tabs container */
+.code-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+/* Individual tab */
+.spiral-tab {
+    padding: 6px 14px;
+    background: #111827;
+    color: #9CA3AF;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Active tab */
+.spiral-tab.active {
+    color: #F97316;
+}
+
+/* Code box */
+.code-box {
+    background: #111827;
+    color: #E5E7EB;
+    padding: 18px;
+    border-radius: 10px;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+/* Practice */
+.practice li {
+    margin-bottom: 8px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .page-title {
+        font-size: 30px;
+    }
+}

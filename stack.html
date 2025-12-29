@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Balanced Parentheses – Stack Visualizer</title>
+    <link rel="stylesheet" href="stack.css">
+</head>
+<body>
+<a href="index.html" class="back-btn">← Back to Home</a>
+
+<div class="page-wrapper">
+
+    <h1 class="page-title">Balanced Parentheses</h1>
+    <p class="page-subtitle">Step-by-step stack visualization</p>
+
+    <!-- TRY IT YOURSELF -->
+    <div class="input-area">
+        <input type="text" id="bracketInput" placeholder="Enter brackets e.g. {[()]}">
+        <button onclick="startSteps()">Start</button>
+    </div>
+
+    <!-- VISUALIZATION -->
+    <div id="string-output"></div>
+    <div id="stack-output"></div>
+
+    <!-- CONTROLS -->
+    <div id="algorithm-steps"></div>
+    <div id="controls" class="controls">
+    <button id="nextBtn" onclick="renderNextStep()" style="display:none">
+        Next Step
+    </button>
+</div>
+
+    <div id="status-output"></div>
+
+    <!-- ================= CODE SNIPPETS ================= -->
+    <section class="section">
+        <h2>Code Implementation</h2>
+
+        <div class="code-tabs">
+            <button class="tab active" onclick="switchCode('c', this)">C</button>
+            <button class="tab" onclick="switchCode('java', this)">Java</button>
+            <button class="tab" onclick="switchCode('python', this)">Python</button>
+        </div>
+
+        <pre class="code-box" id="code-display"></pre>
+    </section>
+
+    <!-- ================= VIDEO ================= -->
+    <section class="section">
+        <h2>Video Explanation</h2>
+        <iframe
+            src="https://www.youtube.com/embed/NlHupEeDXzY"
+            title="Balanced Parentheses using Stack"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <!-- ================= EXAMPLES ================= -->
+    <section class="section">
+        <h2>Example Problems</h2>
+        <div id="example-output" class="examples"></div>
+    </section>
+
+</div>
+
+<script src="stack.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product of Array Except Self</title>
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+<a href="index.html" class="back-btn">← Back to Home</a>
+<div class="page-wrapper">
+
+    <h1 class="title">Product of Array Except Self</h1>
+
+    <!-- Input -->
+    <div class="input-area">
+        <input type="text" id="arrayInput" placeholder="Enter array e.g. 1,2,3,4">
+        <button onclick="prepareArrays()">Start</button>
+    </div>
+
+    <!-- Options -->
+    <div class="option-buttons">
+        <button id="prefixBtn" onclick="startPrefix()" disabled>Prefix Array</button>
+        <button id="suffixBtn" onclick="startSuffix()" disabled>Suffix Array</button>
+        <button id="finalBtn" onclick="startFinal()" disabled>Final Product</button>
+    </div>
+
+    <!-- Input Array -->
+    <h2>Input Array</h2>
+    <div id="input-array" class="array-grid"></div>
+
+    <!-- Calculated Array -->
+    <h2>Calculated Array</h2>
+    <div id="calc-array" class="array-grid"></div>
+
+    <!-- CONTROLS (SEPARATE BLOCK – FIXED) -->
+    <div class="controls">
+        <button id="prevBtn" onclick="prevStep()" disabled>Previous</button>
+        <button id="nextBtn" onclick="nextStep()" disabled>Next</button>
+    </div>
+
+    <!-- Step Description -->
+    <div id="step-text" class="step-text"></div>
+
+</div>
+
+<script src="product.js"></script>
+</body>
+</html>
